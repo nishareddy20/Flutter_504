@@ -3,7 +3,7 @@
 | File | Concept | Description |
 | :--- | :--- | :--- |
 | `experiment1a.dart` | **Simple Dart Program** | Introduces basic Dart concepts: `void main()`, `print()` for I/O, variable declaration (`int x`), and **string interpolation** (`${x + y}`). |
-| `1b` | **Installation** | Guide for setting up the required Flutter SDK and Dart environment. |
+
 
 ---
 
